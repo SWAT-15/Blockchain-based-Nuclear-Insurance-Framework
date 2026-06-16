@@ -1,0 +1,114 @@
+{
+  "alarm_threshold": 0.8,
+  "binary_test": {
+    "average_precision": 1.0,
+    "f1": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "roc_auc": 1.0
+  },
+  "caution": "Metrics are preliminary because the supplied dataset contains only one normal trajectory. Use diverse real or simulator-generated normal runs for credible external validation.",
+  "event_detection": {
+    "by_accident_type": {
+      "FLB": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "LLB": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "LOCA": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "LOCAC": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "LR": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "MD": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "RI": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "RW": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "SGATR": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "SGBTR": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "SLBIC": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      },
+      "SLBOC": {
+        "detected_runs": 1,
+        "median_detection_delay_seconds": 9.5,
+        "recall": 1.0,
+        "runs": 1
+      }
+    },
+    "detected_runs": 12,
+    "median_detection_delay_seconds": 9.5,
+    "p95_detection_delay_seconds": 9.5,
+    "recall": 1.0,
+    "test_runs": 12
+  },
+  "false_alarms_on_held_out_normal_rows": 0,
+  "false_alarms_per_held_out_normal_hour": 0.0,
+  "feature_count": 644,
+  "held_out_normal_hours": 0.17222222222222222,
+  "normal_csv_count": 6,
+  "normal_split_strategy": "file_level",
+  "run_counts": {
+    "test": 12,
+    "train": 41,
+    "validation": 12
+  },
+  "sensor_count": 92,
+  "test_example_counts": {
+    "negative": 74,
+    "positive": 406
+  },
+  "training_example_counts": {
+    "negative_accident_prefix": 41,
+    "negative_real_normal": 767,
+    "negative_synthetic_normal": 1300,
+    "positive": 1476
+  }
+}
